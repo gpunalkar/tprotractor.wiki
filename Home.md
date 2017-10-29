@@ -15,3 +15,8 @@
 ## Reporting
 ## Logging
 ## Frameworks
+
+
+onPrepare: function(){
+   browser.ignoreSynchronization = true;
+}
