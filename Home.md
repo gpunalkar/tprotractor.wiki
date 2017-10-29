@@ -20,3 +20,19 @@
 onPrepare: function(){
    browser.ignoreSynchronization = true;
 }
+
+## Function
+
+element.all(
+
+element(by.method)
+
+browser.findElement(by.method)
+
+* id
+* classname
+* tagname
+* repeater
+* xpath
+* button
+* buttintext
